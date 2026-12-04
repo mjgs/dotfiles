@@ -80,3 +80,6 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 # NVM_DIR is defined in the exports file.
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"
+
+# Postgres
+export PATH="/opt/homebrew/opt/libpq/bin:$PATH"
